@@ -1,0 +1,10 @@
+@import "../node_modules/@syncfusion/ej2-tailwind3-theme/styles/button/index.css";
+@import "../node_modules/@syncfusion/ej2-tailwind3-theme/styles/document-editor/index.css";
+@import "../node_modules/@syncfusion/ej2-tailwind3-theme/styles/document-editor-container/index.css";
+@import "../node_modules/@syncfusion/ej2-tailwind3-theme/styles/pdfviewer/index.css";
+@import "../node_modules/@syncfusion/ej2-tailwind3-theme/styles/pptxeditor/index.css";
+
+html,
+body {
+  height: 95%;
+}

@@ -1,0 +1,10 @@
+<header class="viewer-header">
+    <a ejs-button routerLink="/" cssClass="e-outline">&larr; Back</a>
+    <h2>DOCX Viewer (read-only)</h2>
+</header>
+
+<ejs-documenteditorcontainer id="container" #documenteditorObj height="calc(100vh - 48px)"
+    style="width:100%;display:block" [enableToolbar]="true" toolbarMode="Ribbon" [fileMenuItems]="fileMenuItems"
+    [serviceUrl]="serviceUrl" [restrictEditing]="true" (created)="onCreated()"
+    (selectionChange)="onSelectionChange()">
+</ejs-documenteditorcontainer>

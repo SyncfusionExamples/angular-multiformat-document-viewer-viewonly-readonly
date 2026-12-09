@@ -1,0 +1,22 @@
+:host {
+  user-select: none;
+}
+
+@media print {
+  :host {
+    display: none;
+  }
+}
+
+.viewer-header {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  height: 48px;
+  padding: 0 1rem;
+}
+
+.viewer-header h2 {
+  margin: 0;
+  font-size: 1.1rem;
+}

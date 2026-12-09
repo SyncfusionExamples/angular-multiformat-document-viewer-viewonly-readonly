@@ -1,0 +1,7 @@
+{
+  "/angular-multiformat-document-viewer/api": {
+    "target": "http://localhost:5000",
+    "secure": false,
+    "pathRewrite": { "^/angular-multiformat-document-viewer": "" }
+  }
+}
